@@ -1,0 +1,13 @@
+scenario,controller,n_seeds,mean_wait_s_mean,max_wait_s_mean,mean_time_loss_s_mean,stops_per_veh_mean,mean_queue_veh_mean,max_queue_veh_mean,throughput_veh_h_mean,mean_wait_s_sd
+low,fixed,3,8.31,29.67,13.32,0.58,0.67,7.33,1163.67,0.34
+low,rule,3,7.66,27.0,12.61,0.58,0.62,7.33,1164.33,0.16
+low,rule_noise30,3,7.66,27.0,12.61,0.58,0.62,7.33,1164.33,0.16
+medium,fixed,3,9.07,30.67,14.83,0.62,1.5,13.67,2370,0.28
+medium,rule,3,7.99,29.67,13.76,0.62,1.32,13,2371.67,0.13
+medium,rule_noise30,3,7.99,29.67,13.76,0.62,1.32,13,2371.67,0.13
+high,fixed,3,9.76,41.67,16.41,0.67,2.29,18.67,3359,0.27
+high,rule,3,8.96,36.33,15.71,0.68,2.1,16.33,3359.33,0.1
+high,rule_noise30,3,8.96,36.33,15.71,0.68,2.1,16.33,3359.33,0.1
+asymmetric,fixed,3,9.36,31.67,15.53,0.64,1.25,15,1903.33,0.22
+asymmetric,rule,3,8.7,35.0,14.96,0.66,1.16,15,1905.67,0.38
+asymmetric,rule_noise30,3,8.7,35.0,14.96,0.66,1.16,15,1905.67,0.38

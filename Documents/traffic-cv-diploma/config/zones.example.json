@@ -1,0 +1,9 @@
+{
+  "_note": "Polygons in pixel coordinates of the video frame; draw them on a sample frame and verify before analysis.",
+  "zones": [
+    {"approach": "north", "polygon": [[420, 60], [620, 60], [640, 300], [400, 300]]},
+    {"approach": "south", "polygon": [[380, 520], [660, 520], [700, 700], [340, 700]]},
+    {"approach": "east",  "polygon": [[700, 320], [1000, 330], [1000, 440], [700, 430]]},
+    {"approach": "west",  "polygon": [[40, 330], [340, 320], [340, 430], [40, 440]]}
+  ]
+}

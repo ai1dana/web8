@@ -1,0 +1,12 @@
+stages: [check]
+
+lint-and-test:
+  stage: check
+  image: python:3.11-slim
+  script:
+    - pip install -q -r requirements-dev.txt
+    - ruff check src tests
+    - pytest -q
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

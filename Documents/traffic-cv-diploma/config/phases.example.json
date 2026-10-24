@@ -1,0 +1,26 @@
+{
+  "_description": "Example configuration for the four-approach intersection used in the prototype. Confirm the crossing widths and signal timings for the selected site before running the final evaluation.",
+  "phases": [
+    {
+      "name": "NS",
+      "approaches": ["north", "south"],
+      "crossing_width_m": 14,
+      "g_max": 30
+    },
+    {
+      "name": "EW",
+      "approaches": ["east", "west"],
+      "crossing_width_m": 14,
+      "g_max": 30
+    }
+  ],
+  "timing": {
+    "yellow_s": 4,
+    "all_red_s": 2
+  },
+  "params": {
+    "headway_s": 2.0,
+    "max_wait_s": 60.0,
+    "flow_weight": 0.0
+  }
+}

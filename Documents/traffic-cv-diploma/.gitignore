@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+runs/
+data/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.onnx
+.DS_Store

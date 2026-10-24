@@ -1,0 +1,7 @@
+flowchart LR
+  video["Recorded test video"] --> sys
+  data["Public dataset (UA-DETRAC)"] --> sys
+  analyst(["Analyst or researcher"]) <--> sys
+  supervisor(["Supervisor or traffic expert"]) --> sys
+  sys[["Prototype: counts vehicles by approach, recommends green time"]] --> sumo["SUMO simulator (optional, evaluation)"]
+  sys -. "not connected (out of scope)" .- ctrl["Live signal controller"]

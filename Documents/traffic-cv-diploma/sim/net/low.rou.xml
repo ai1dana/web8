@@ -1,0 +1,19 @@
+<routes>
+  <vType id="car" accel="2.6" decel="4.5" length="4.5" minGap="2.5" maxSpeed="13.89"/>
+  <route id="n_str" edges="n_in s_out"/>
+  <route id="n_rt" edges="n_in w_out"/>
+  <route id="s_str" edges="s_in n_out"/>
+  <route id="s_rt" edges="s_in e_out"/>
+  <route id="e_str" edges="e_in w_out"/>
+  <route id="e_rt" edges="e_in n_out"/>
+  <route id="w_str" edges="w_in e_out"/>
+  <route id="w_rt" edges="w_in s_out"/>
+  <flow id="n_str" route="n_str" type="car" begin="0" end="3600" period="exp(0.066667)" departLane="best" departSpeed="max"/>
+  <flow id="n_rt" route="n_rt" type="car" begin="0" end="3600" period="exp(0.016667)" departLane="best" departSpeed="max"/>
+  <flow id="s_str" route="s_str" type="car" begin="0" end="3600" period="exp(0.066667)" departLane="best" departSpeed="max"/>
+  <flow id="s_rt" route="s_rt" type="car" begin="0" end="3600" period="exp(0.016667)" departLane="best" departSpeed="max"/>
+  <flow id="e_str" route="e_str" type="car" begin="0" end="3600" period="exp(0.066667)" departLane="best" departSpeed="max"/>
+  <flow id="e_rt" route="e_rt" type="car" begin="0" end="3600" period="exp(0.016667)" departLane="best" departSpeed="max"/>
+  <flow id="w_str" route="w_str" type="car" begin="0" end="3600" period="exp(0.066667)" departLane="best" departSpeed="max"/>
+  <flow id="w_rt" route="w_rt" type="car" begin="0" end="3600" period="exp(0.016667)" departLane="best" departSpeed="max"/>
+</routes>

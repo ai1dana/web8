@@ -1,0 +1,18 @@
+flowchart LR
+  analyst(["Analyst"])
+  supervisor(["Supervisor"])
+  sumo(["SUMO simulator"])
+  subgraph proto["Prototype (system boundary)"]
+    uc1("Load a video")
+    uc2("Define zones and count lines")
+    uc3("Run analysis")
+    uc4("View overlay and counts")
+    uc5("View recommendation and why")
+    uc6("Export results")
+    uc7("Review parameters and bounds")
+    uc8("Inspect logs and decisions")
+    uc9("Replay plan in SUMO")
+  end
+  analyst --- uc1 & uc2 & uc3 & uc4 & uc5 & uc6
+  supervisor --- uc7 & uc8
+  sumo --- uc9

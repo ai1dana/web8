@@ -1,0 +1,10 @@
+flowchart TD
+  vi["Video input (FR-1)"] --> det["Detector (FR-2)"]
+  det --> trk["Tracker, e.g. ByteTrack (FR-2)"]
+  trk --> zc["Zone and count module (FR-3, FR-4)"]
+  zc --> rec["Recommendation module + safety bounds (FR-5, NFR-5)"]
+  zc --> store[("Results store: run_config.json, measurements.csv, recommendations.csv, run.log")]
+  rec --> store
+  store --> dash["Dashboard (FR-4, FR-6, FR-7)"]
+  store --> ev["Evaluation scripts"]
+  rec -. "evaluation only" .-> sumo["SUMO replay"]

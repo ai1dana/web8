@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor A as Analyst
+  participant D as Dashboard
+  participant C as CV worker
+  participant L as Logic engine
+  participant S as Store
+  A->>D: load video and zones
+  D->>C: start analysis
+  C->>S: write measurements
+  C->>L: counts per approach
+  L->>S: write recommendation
+  D->>S: read results
+  S-->>D: results
+  D-->>A: show results
+  Note over L,S: no message goes to a signal controller
